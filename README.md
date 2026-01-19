@@ -7,10 +7,9 @@ A web application that converts text to speech using the Web Speech API.
 ```
 text to speech/
 ├── README.md         # Readme
-starter/
-├── index.html    # Structure and content
-├── style.css     # Dark theme styling
-└── app.js        # Speech synthesis logic
+├── index.html        # Main HTML file
+├── style.css         # Dark theme styling
+└── app.js            # Speech synthesis logic
 ```
 
 ## Features
@@ -20,12 +19,11 @@ starter/
 - Adjustable speech rate and pitch
 - Play, pause, and stop controls
 - Dark theme UI
+- Keyboard shortcuts (Ctrl/Cmd + Enter to speak)
 
 ## How to Use
 
-Open `starter/index.html` in your browser to use the application.
-
-## Implementation Guide
+Open `index.html` in your browser to use the application.
 
 The starter directory contains files with TODO placeholders for you to implement the speech synthesis functionality.
 
